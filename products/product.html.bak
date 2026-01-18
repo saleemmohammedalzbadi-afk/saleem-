@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="productStyle.css">
+   <link rel="stylesheet" href="../fontawesome/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <ul>
+            <li><a href="../Home/index.html">Home</a></li>
+            <li><a href="../About/About.html">About</a></li>
+            <li><a href="../products/product.html">Product</a></li>
+            <li><a href="../Offers/Offers.html">Offers</a></li>
+            <li><a href="../Login/Login.html">Login</a></li>
+        </ul>
+    </header>
+    <div class="container">
+
+
+    <div class="card card1">
+
+    <img src="../img1233/1.jpg" alt="">
+
+<ul>
+<li class="list">سيارة رياضية*</li>
+<li> فاخرة</li>
+<li> أداء قوي</li>
+<li>تصميم عصري</li>
+
+</ul>
+
+    </div>
+
+    <div class="card card2">
+        <img src="../img1233/4.jpg" alt="">
+
+        <ul>
+        <li class="list"> سيارةعائلية*</li>
+        <li>مثالية للرحلات</li>
+        <li>أمان*</li>
+        
+        </ul>
+        
+    </div>
+
+    <div class="card card3">
+
+        <img src="../img1233/IMG_4.jpg" alt="">
+
+        <ul>
+        <li class="list">سيارة اقتصادية*</li>
+        <li>للتنقل ايومي</li>
+        <li> استهلاك منخفض للوقود</li>
+        
+        
+        </ul>
+        
+    </div>
+
+    
+</div>
+<div class="box">vnm</div>
+
+<footer>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-snapchat-ghost"></i></a>
+          </div>
+</footer>
+</body>
+</html>
